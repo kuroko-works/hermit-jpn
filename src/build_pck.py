@@ -54,7 +54,7 @@ with open(os.path.join(DIST, MOD_ID + ".pck"), "wb") as f:
 manifest = {
     "id": MOD_ID,
     "name": "The Hermit 日本語化",
-    "author": "danli",
+    "author": "kuroko-works",
     "description": "The Hermit MODの日本語ローカライズ(カード・レリック・パワー・キーワード・建築家との会話)。",
     "version": "v1.0.0",
     "has_pck": True,
